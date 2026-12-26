@@ -49,7 +49,7 @@ public class Cola {
 
     public void vaciar(){
         this.frente=null;
-        this.frente=null;
+        this.fin=null;
 
     }
     public boolean esVacia(){
